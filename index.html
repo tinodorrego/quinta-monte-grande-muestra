@@ -213,7 +213,7 @@ nav a{display:inline}
   <p>Muestra hecha por TrebolStudio para Quinta Monte Grande. Todavía no es el sitio oficial.</p>
 </div></footer>
 
-<div class="fija"><a class="btn" href="https://wa.me/5491168866268?text=Hola%2C%20quiero%20consultar%20por%20una%20fecha" target="_blank" rel="noopener">Escribir por WhatsApp</a></div>
+<div class="fija"><a class="btn" href="https://wa.me/5491168866268?text=%C2%A1Hola%21%20Vi%20la%20web%20de%20la%20quinta%20y%20quisiera%20consultar%20disponibilidad%20para%20un%20evento." target="_blank" rel="noopener">Escribir por WhatsApp</a></div>
 
 <script>
 /* fotos: agregar o sacar acá */
@@ -286,8 +286,8 @@ form.fecha.min=new Date().toLocaleDateString("en-CA",{timeZone:"America/Argentin
 document.querySelectorAll("[data-tipo]").forEach(function(a){a.onclick=function(){form.tipo.value=a.dataset.tipo}});
 form.onsubmit=function(e){
   e.preventDefault();
-  var f=form.fecha.value.split("-").reverse().join("/");
-  var m="Hola, soy "+form.nombre.value.trim()+". Quiero consultar por una fecha.\nEvento: "+form.tipo.value+"\nFecha: "+f+"\nInvitados: "+form.invitados.value;
+  var f=new Date(form.fecha.value+"T12:00:00").toLocaleDateString("es-AR",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+  var m="¡Hola! Mi nombre es "+form.nombre.value.trim()+" y quisiera consultar disponibilidad para un evento.\n\n*Tipo de evento:* "+form.tipo.value+"\n*Fecha:* "+f+"\n*Cantidad de invitados:* "+form.invitados.value+"\n\n¿Tienen libre esa fecha? Me gustaría recibir el presupuesto y saber qué incluye.\n\nMuchas gracias.";
   var url="https://wa.me/5491168866268?text="+encodeURIComponent(m);
   if(!window.open(url,"_blank"))location.href=url;
 };
