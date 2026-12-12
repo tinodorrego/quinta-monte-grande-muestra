@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Quinta Monte Grande · Salón de eventos en Monte Grande</title>
+<meta name="description" content="Salón climatizado, quincho cerrado, parque y pileta iluminada para bodas, 15, egresados, infantiles y festejos. Pérez Iglesias 350, Monte Grande.">
+<link rel="preload" href="fonts/display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fotos/ig-32.webp" as="image" fetchpriority="high">
+<script>try{var t=localStorage.getItem("tema");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"EventVenue","name":"Quinta Monte Grande","address":{"@type":"PostalAddress","streetAddress":"Pérez Iglesias 350","addressLocality":"Monte Grande","addressRegion":"Buenos Aires","addressCountry":"AR"},"telephone":"+5491168866268","sameAs":["https://www.instagram.com/quinta.monte/"]}</script>
+<style>
+@font-face{font-family:Display;src:url(fonts/display.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:Texto;src:url(fonts/text.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Texto;src:url(fonts/text-bold.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--bg:#f3f1e8;--ink:#141b14;--muted:#495546;--line:#c9cbbb;--leaf:#b4dd45;--leaf-ink:#141b14;--link:#3c6317;--night:#111711;--night-ink:#f1f2e9}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1510;--ink:#eef0e6;--muted:#b3bcae;--line:#2f3a2f;--link:#b4dd45;--night:#1a231a}}
+:root[data-theme=dark]{--bg:#0f1510;--ink:#eef0e6;--muted:#b3bcae;--line:#2f3a2f;--link:#b4dd45;--night:#1a231a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 Texto,system-ui,sans-serif;padding-bottom:84px}
+h1,h2,h3{font-family:Display,"Arial Narrow",sans-serif;font-weight:800;line-height:.92;text-transform:uppercase;text-wrap:balance}
+h2{font-size:clamp(2.6rem,9vw,5rem)}
+h3{font-size:1.75rem;line-height:1}
+a{color:var(--link)}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
+.brand{display:flex;align-items:center;min-height:44px;white-space:nowrap;font:800 clamp(1.05rem,4.6vw,1.35rem)/1 Display,sans-serif;text-transform:uppercase;color:var(--ink);text-decoration:none}
+nav{display:flex;align-items:center;gap:22px}
+nav a{color:var(--ink);text-decoration:none;display:none}
+nav a:hover{color:var(--link)}
+.tema{min-width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:none;color:var(--ink);cursor:pointer;display:grid;place-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;background:var(--leaf);color:var(--leaf-ink);border:0;border-radius:4px;font:700 1.05rem Texto,sans-serif;text-decoration:none;cursor:pointer;transition:transform .16s cubic-bezier(.23,1,.32,1)}
+.btn:active{transform:scale(.97)}
+.btn2{background:none;border:1px solid var(--ink);color:var(--ink)}
+/* portada */
+.hero{position:relative;display:flex;align-items:flex-end;min-height:min(880px,calc(100svh - 64px));overflow:hidden;background:#0b100c;color:#fff}
+.hero .fondo,.hero .fondo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .fondo{z-index:0}
+.hero .fondo img{opacity:0;will-change:transform,opacity}
+.hero .fondo img:first-child{opacity:1}
+.hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(to top,rgb(8 13 9/.94) 8%,rgb(8 13 9/.6) 42%,rgb(8 13 9/.12) 75%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:40px}
+.hero h1{font-size:clamp(4.2rem,19vw,11rem)}
+.hero h1 span{display:block}
+.hero h1 span:last-child{color:var(--leaf)}
+.hero p{max-width:36ch;margin:16px 0 22px;font-size:1.2rem}
+.hero .btn2{border-color:#fff;color:#fff}
+.puntos{display:flex;gap:6px;margin-top:24px}
+.puntos i{width:28px;height:4px;background:rgb(255 255 255/.35)}
+.puntos i.on{background:var(--leaf)}
+/* cintas */
+.cintas{display:grid;gap:10px;padding:10px 0;overflow:hidden;background:#0b100c}
+.cinta{display:flex;gap:10px;width:max-content;will-change:transform}
+.cinta img{width:clamp(150px,42vw,300px);aspect-ratio:4/5;object-fit:cover;border-radius:6px;cursor:zoom-in}
+/* carruseles */
+.tabs{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;margin-top:26px;padding:4px 0}
+.tabs button{flex:none;min-height:48px;padding:0 20px;border:1px solid var(--line);border-radius:99px;background:none;color:var(--ink);font:700 1rem Texto,sans-serif;cursor:pointer;transition:background-color .2s,color .2s}
+.tabs button[aria-selected=true]{background:var(--leaf);border-color:var(--leaf);color:var(--leaf-ink)}
+.frase{margin-top:16px;font-size:1.15rem;min-height:3.2em;max-width:52ch}
+.carrusel{position:relative;margin-top:18px}
+.pista{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:12px calc(50% - var(--w)/2);--w:min(78vw,420px)}
+.pista::-webkit-scrollbar,.tabs::-webkit-scrollbar{display:none}
+.slide{flex:none;width:var(--w);aspect-ratio:4/5;scroll-snap-align:center;border:0;padding:0;background:var(--night);border-radius:10px;overflow:hidden;cursor:zoom-in;position:relative;transform:scale(calc(1 - var(--d,0)*.1));opacity:calc(1 - var(--d,0)*.45);box-shadow:0 14px 34px rgb(0 0 0/.28)}
+.slide img{width:100%;height:100%;object-fit:cover}
+.slide span{position:absolute;left:0;right:0;bottom:0;padding:44px 16px 14px;text-align:left;color:#fff;font:800 1.6rem/1 Display,sans-serif;text-transform:uppercase;background:linear-gradient(to top,rgb(0 0 0/.8),transparent)}
+.zoom14 img{transform:scale(1.45)}
+.flecha{position:absolute;top:50%;margin-top:-26px;width:52px;height:52px;border-radius:50%;border:0;background:var(--leaf);color:var(--leaf-ink);font:700 1.6rem/1 Texto,sans-serif;cursor:pointer;z-index:2;box-shadow:0 4px 14px rgb(0 0 0/.35)}
+.flecha.izq{left:4px}.flecha.der{right:4px}
+.cuenta{text-align:center;color:var(--muted);margin-top:4px;font-variant-numeric:tabular-nums}
+/* visor */
+dialog{border:0;padding:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:rgb(6 10 7/.96);color:#fff}
+dialog img{position:absolute;inset:64px 8px 84px;width:calc(100% - 16px);height:calc(100% - 148px);object-fit:contain}
+dialog button{position:absolute;min-width:52px;height:52px;border-radius:50%;border:1px solid #fff;background:none;color:#fff;font-size:1.5rem;cursor:pointer}
+.franja{background:var(--leaf);color:var(--leaf-ink);font:800 1.5rem/1.2 Display,sans-serif;text-transform:uppercase;padding:14px 0}
+.franja ul{display:flex;flex-wrap:wrap;gap:4px 34px;list-style:none;justify-content:space-between}
+section.wrap{padding-top:72px}
+.intro{color:var(--muted);max-width:52ch;margin-top:14px}
+.lista{list-style:none;margin-top:30px;border-top:2px solid var(--ink)}
+.lista li{display:grid;gap:4px;padding:18px 0;border-bottom:1px solid var(--line)}
+.lista p{color:var(--muted)}
+.eventos{display:grid;margin-top:30px;border-top:2px solid var(--ink)}
+.eventos a{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:20px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+.eventos strong{font:800 clamp(2rem,7vw,3.6rem)/1 Display,sans-serif;text-transform:uppercase}
+.eventos span{color:var(--link);font-weight:700;white-space:nowrap}
+.noche{background:var(--night);color:var(--night-ink);margin-top:80px;padding:64px 0}
+.noche ul{list-style:none;columns:2 240px;column-gap:40px;margin-top:28px}
+.noche li{break-inside:avoid;padding:13px 0;border-bottom:1px solid #3a473a}
+form{display:grid;gap:16px;margin-top:30px;max-width:640px}
+label{display:grid;gap:6px;font-weight:700}
+input,select{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--muted);border-radius:4px;min-height:50px;padding:0 12px;width:100%}
+.nota{font-size:.95rem;color:var(--muted)}
+footer{margin-top:80px;border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:.95rem}
+.fija{position:fixed;left:12px;right:12px;bottom:12px;z-index:6}
+.fija .btn{width:100%;box-shadow:0 6px 20px rgb(0 0 0/.3)}
+@media (min-width:860px){
+body{padding-bottom:0}
+nav a{display:inline}
+.fija{display:none}
+.pista{--w:380px}
+.flecha.izq{left:24px}.flecha.der{right:24px}
+.lista li{grid-template-columns:320px 1fr;align-items:baseline}
+}
+.js .rev{opacity:0;transform:translateY(16px);transition:opacity .6s cubic-bezier(.23,1,.32,1),transform .6s cubic-bezier(.23,1,.32,1)}
+.js .rev.ve{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rev{transform:none;transition:opacity .3s}.btn{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="#top">Quinta Monte Grande</a>
+  <nav aria-label="Principal">
+    <a href="#lugar">El lugar</a><a href="#eventos">Eventos</a><a href="#galeria">Galería</a><a href="#fecha">Consultar fecha</a>
+    <button class="tema" type="button" aria-label="Cambiar entre modo claro y oscuro"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="7.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M9 1.5a7.5 7.5 0 0 1 0 15z" fill="currentColor"/></svg></button>
+  </nav>
+</div></header>
+
+<main id="top">
+<div class="hero">
+  <div class="fondo">
+    <img src="fotos/ig-32.webp" alt="Galería de la quinta con reposeras de madera al sol" fetchpriority="high">
+    <img src="fotos/cat-01.jpg" alt="Pareja de novios sonriendo en el parque">
+    <img src="fotos/ig-24.webp" alt="Mesa de 18 años en negro y dorado">
+    <img src="fotos/ig-22.webp" alt="Ceremonia de boda al aire libre bajo un gazebo blanco">
+    <img src="fotos/cat-07.jpg" alt="Invitados festejando en el salón con luces">
+  </div>
+  <div class="wrap">
+    <h1><span>Quinta</span><span>Monte</span><span>Grande</span></h1>
+    <p>Salón, parque y pileta para que tu fiesta pase toda en un mismo lugar. Monte Grande.</p>
+    <div class="acciones">
+      <a class="btn" href="#fecha">Consultar mi fecha</a>
+      <a class="btn btn2" href="#galeria">Ver fotos</a>
+    </div>
+    <div class="puntos" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+  </div>
+</div>
+
+<div class="franja"><ul class="wrap"><li>Bodas</li><li>15 años</li><li>Egresados</li><li>Infantiles</li></ul></div>
+<div class="cintas" aria-label="Fotos de eventos en la quinta"><div class="cinta"></div><div class="cinta"></div></div>
+
+<section id="lugar" class="wrap">
+  <h2 class="rev">El lugar</h2>
+  <p class="intro rev">Adentro y afuera para tu evento, con todo en el mismo predio.</p>
+  <ul class="lista">
+    <li class="rev"><h3>Salón climatizado</h3><p>Fresco en verano y templado en invierno, con sonido e iluminación profesional.</p></li>
+    <li class="rev"><h3>Quincho cerrado</h3><p>Con techo de teja, para estar cómodos aunque cambie el clima.</p></li>
+    <li class="rev"><h3>Parque y patio</h3><p>Espacios al aire libre para la recepción, las fotos y los chicos.</p></li>
+    <li class="rev"><h3>Pileta iluminada</h3><p>Una pileta grande que de noche cambia todo el ambiente.</p></li>
+    <li class="rev"><h3>Cocina y parrilla</h3><p>Cocina equipada con horno y freezer, y parrilla bajo techo.</p></li>
+  </ul>
+</section>
+
+<section id="eventos" class="wrap">
+  <h2 class="rev">¿Qué festejás?</h2>
+  <p class="intro rev">Elegí tu evento y completá la consulta.</p>
+  <div class="eventos">
+    <a class="rev" href="#fecha" data-tipo="Boda"><strong>Bodas</strong><span>Consultar</span></a>
+    <a class="rev" href="#fecha" data-tipo="Fiesta de 15"><strong>15 años</strong><span>Consultar</span></a>
+    <a class="rev" href="#fecha" data-tipo="Egresados"><strong>Egresados</strong><span>Consultar</span></a>
+    <a class="rev" href="#fecha" data-tipo="Fiesta infantil"><strong>Infantiles</strong><span>Consultar</span></a>
+    <a class="rev" href="#fecha" data-tipo="Otro festejo"><strong>Otro festejo</strong><span>Consultar</span></a>
+  </div>
+</section>
+
+<div class="noche"><div class="wrap">
+  <h2 class="rev">Vos venís a festejar</h2>
+  <ul class="rev">
+    <li>Catering y menú completo</li><li>Servicio a la mesa</li><li>Mesa dulce</li><li>Decoración</li>
+    <li>DJ</li><li>Sonido e iluminación</li><li>Coordinación del evento</li><li>Atención nocturna</li>
+  </ul>
+</div></div>
+
+<section id="galeria">
+  <div class="wrap">
+    <h2 class="rev">Fiestas en la quinta</h2>
+    <div class="tabs" role="tablist" aria-label="Tipo de evento"></div>
+    <p class="frase"></p>
+  </div>
+  <div class="carrusel">
+    <button class="flecha izq" type="button" aria-label="Foto anterior">‹</button>
+    <div class="pista" tabindex="0" aria-label="Fotos, deslizá para ver más"></div>
+    <button class="flecha der" type="button" aria-label="Foto siguiente">›</button>
+  </div>
+  <p class="cuenta" aria-live="polite"></p>
+  <p class="intro wrap">Más fotos y videos en <a href="https://www.instagram.com/quinta.monte/" target="_blank" rel="noopener">Instagram @quinta.monte</a>.</p>
+</section>
+
+<section id="fecha" class="wrap">
+  <h2 class="rev">Consultá tu fecha</h2>
+  <p class="intro">Completá estos datos y se abre WhatsApp con el mensaje listo para enviar.</p>
+  <form>
+    <label>Tu nombre<input name="nombre" autocomplete="given-name" required></label>
+    <label>Tipo de evento<select name="tipo"><option>Boda</option><option selected>Fiesta de 15</option><option>Egresados</option><option>Fiesta infantil</option><option>Otro festejo</option></select></label>
+    <label>Fecha que tenés pensada<input type="date" name="fecha" required></label>
+    <label>Cantidad de invitados<input type="number" name="invitados" min="1" inputmode="numeric" required></label>
+    <button class="btn" type="submit">Enviar por WhatsApp</button>
+  </form>
+</section>
+
+<section class="wrap">
+  <h2 class="rev">Cómo llegar</h2>
+  <p class="intro">Pérez Iglesias 350, Monte Grande, Buenos Aires.<br>Teléfono y WhatsApp: <a href="tel:+5491168866268">11 6886-6268</a></p>
+  <p style="margin-top:22px"><a class="btn btn2" href="https://www.google.com/maps/search/?api=1&query=P%C3%A9rez+Iglesias+350%2C+Monte+Grande" target="_blank" rel="noopener">Abrir en Google Maps</a></p>
+</section>
+</main>
+<dialog aria-label="Foto ampliada"><img alt=""><button type="button" data-v="0" style="top:8px;right:8px" aria-label="Cerrar">×</button><button type="button" data-v="-1" style="bottom:16px;left:24px" aria-label="Anterior">‹</button><button type="button" data-v="1" style="bottom:16px;right:24px" aria-label="Siguiente">›</button></dialog>
+
+<footer><div class="wrap">
+  <p>Quinta Monte Grande · <a href="https://www.instagram.com/quinta.monte/" target="_blank" rel="noopener">Instagram</a></p>
+  <p>Muestra hecha por TrebolStudio para Quinta Monte Grande. Todavía no es el sitio oficial.</p>
+</div></footer>
+
+<div class="fija"><a class="btn" href="https://wa.me/5491168866268?text=Hola%2C%20quiero%20consultar%20por%20una%20fecha" target="_blank" rel="noopener">Escribir por WhatsApp</a></div>
+
+<script>
+/* fotos: agregar o sacar acá */
+var ALBUMES=[
+ {n:"Bodas",f:"Organizamos todos los detalles de tu boda, con ceremonia al aire libre.",fotos:[["cat-01","Novios"],["ig-22","Ceremonia en el parque"],["cat-02","Sí, quiero"],["ig-26","Lanzamiento del ramo"],["cat-03","El beso"],["ig-20","Gazebo"]]},
+ {n:"15 y cumpleaños",f:"Mesas principales armadas a tu gusto, para 15, 18, 60 o lo que festejes.",fotos:[["ig-24","Los 18"],["ig-13","Los 15"],["ig-35","Los 60"],["cat-06","Mesa temática"],["ig-21","Mesa dulce"],["ig-30","Torta y luces"]]},
+ {n:"Infantiles",f:"Ambientaciones temáticas para los más chicos y para baby shower.",fotos:[["ig-31","Circo"],["ig-16","Cuento"],["ig-23","Globos y color"],["ig-25","Baby shower"],["ig-34","Primer año"],["ig-18","Primavera"]]},
+ {n:"El lugar",f:"Parque arbolado, galería y espacios al aire libre.",fotos:[["ig-32","La galería"],["parque","El parque de tarde"],["cat-04","Mesas al sol"],["ig-17","Detalles de campo"]]},
+ {n:"La fiesta",f:"Sonido, luces y pista para que no se corte.",fotos:[["cat-07","Todos a la pista"],["deco-interior","Rincón de la torta"],["mesa-principal","Mesa principal","zoom14"]]}
+];
+var src=function(n){return "fotos/"+n+(n.indexOf("ig-")===0?".webp":".jpg")};
+var $=function(q){return document.querySelector(q)};
+var pista=$(".pista"),tabs=$(".tabs"),frase=$(".frase"),cuenta=$(".cuenta"),actual=0,album=0,quieto=matchMedia("(prefers-reduced-motion: reduce)").matches,ultimoToque=0;
+function medir(){
+  var c=pista.scrollLeft+pista.clientWidth/2,mejor=0,min=1e9;
+  [].forEach.call(pista.children,function(e,i){var d=Math.abs(e.offsetLeft-pista.offsetLeft+e.offsetWidth/2-c);e.style.setProperty("--d",Math.min(1,d/e.offsetWidth).toFixed(3));if(d<min){min=d;mejor=i}});
+  actual=mejor;cuenta.textContent=(mejor+1)+" / "+pista.children.length;
+}
+function posicion(i){var e=pista.children[i];return e.offsetLeft-pista.offsetLeft-(pista.clientWidth-e.offsetWidth)/2}
+function ir(i,suave){var n=pista.children.length;pista.scrollTo({left:posicion((i+n)%n),behavior:suave===false||quieto?"auto":"smooth"})}
+function abrirAlbum(k){
+  album=k;var a=ALBUMES[k];
+  pista.innerHTML=a.fotos.map(function(f){return '<button type="button" class="slide '+(f[2]||"")+'" data-f="'+f[0]+'"><img src="'+src(f[0])+'" alt="'+f[1]+', '+a.n+' en Quinta Monte Grande" draggable="false"><span>'+f[1]+'</span></button>'}).join("");
+  frase.textContent=a.f;
+  [].forEach.call(tabs.children,function(b,i){b.setAttribute("aria-selected",i===k)});
+  pista.scrollLeft=0;requestAnimationFrame(medir);
+}
+tabs.innerHTML=ALBUMES.map(function(a){return '<button type="button" role="tab">'+a.n+'</button>'}).join("");
+[].forEach.call(tabs.children,function(b,i){b.onclick=function(){ultimoToque=Date.now();abrirAlbum(i)}});
+pista.addEventListener("scroll",medir,{passive:true});
+["pointerdown","touchstart","wheel","keydown"].forEach(function(ev){$(".carrusel").addEventListener(ev,function(){ultimoToque=Date.now()},{passive:true})});
+$(".flecha.izq").onclick=function(){ir(actual-1)};
+$(".flecha.der").onclick=function(){ir(actual+1)};
+abrirAlbum(0);
+/* cintas */
+var todas=[].concat.apply([],ALBUMES.map(function(a){return a.fotos.filter(function(f){return !f[2]}).map(function(f){return f[0]})}));
+var cintas=document.querySelectorAll(".cinta");
+[].forEach.call(cintas,function(c,k){var l=todas.filter(function(_,i){return i%2===k});c.innerHTML=l.concat(l).map(function(n){return '<img src="'+src(n)+'" alt="" data-f="'+n+'">'}).join("")});
+/* visor */
+var visor=$("dialog"),vimg=visor.querySelector("img"),vi=0,vlista=todas;
+function ver(i){vi=(i+vlista.length)%vlista.length;vimg.src=src(vlista[vi])}
+document.addEventListener("click",function(e){var f=e.target.closest("[data-f]");if(!f)return;vlista=f.closest(".pista")?ALBUMES[album].fotos.map(function(x){return x[0]}):todas;ver(vlista.indexOf(f.dataset.f));visor.showModal()});
+visor.querySelectorAll("button").forEach(function(b){b.onclick=function(){var v=+b.dataset.v;v?ver(vi+v):visor.close()}});
+/* movimiento: portada y cintas en función del tiempo */
+var fondo=document.querySelectorAll(".fondo img"),puntos=document.querySelectorAll(".puntos i");
+function pintar(t){
+  var D=4,n=fondo.length,k=Math.floor(t/D)%n,u=t%D;
+  [].forEach.call(fondo,function(img,i){
+    var sale=i===(k+n-1)%n&&t>=D,op=i===k?(t<D?1:Math.min(1,u/.9)):(sale&&u<.9?1:0);
+    img.style.opacity=op;img.style.zIndex=i===k?2:1;
+    if(i===k||sale){var av=i===k?u:D+u;img.style.transform="scale("+(1.04+av*.022).toFixed(4)+")"}
+  });
+  [].forEach.call(puntos,function(p,i){p.classList.toggle("on",i===k)});
+  [].forEach.call(cintas,function(c,j){var m=c.scrollWidth/2,x=(t*(j?26:34))%m;c.style.transform="translateX("+(j?x-m:-x)+"px)"});
+}
+var inicio=performance.now();
+function cuadro(a){if(!window.manual)pintar(Math.max(0,(a-inicio)/1000));requestAnimationFrame(cuadro)}
+if(!quieto){
+  requestAnimationFrame(cuadro);
+  setInterval(function(){var r=$(".carrusel").getBoundingClientRect();if(!window.manual&&!visor.open&&r.top<innerHeight&&r.bottom>0&&Date.now()-ultimoToque>6000)ir(actual+1)},3200);
+}
+var root=document.documentElement;
+document.querySelector(".tema").onclick=function(){
+  var oscuro=root.dataset.theme?root.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;
+  root.dataset.theme=oscuro?"light":"dark";
+  try{localStorage.setItem("tema",root.dataset.theme)}catch(e){}
+};
+var form=document.querySelector("form");
+form.fecha.min=new Date().toLocaleDateString("en-CA",{timeZone:"America/Argentina/Buenos_Aires"});
+document.querySelectorAll("[data-tipo]").forEach(function(a){a.onclick=function(){form.tipo.value=a.dataset.tipo}});
+form.onsubmit=function(e){
+  e.preventDefault();
+  var f=form.fecha.value.split("-").reverse().join("/");
+  var m="Hola, soy "+form.nombre.value.trim()+". Quiero consultar por una fecha.\nEvento: "+form.tipo.value+"\nFecha: "+f+"\nInvitados: "+form.invitados.value;
+  var url="https://wa.me/5491168866268?text="+encodeURIComponent(m);
+  if(!window.open(url,"_blank"))location.href=url;
+};
+if("IntersectionObserver" in window){
+  root.classList.add("js");
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("ve");io.unobserve(x.target)}})},{rootMargin:"0px 0px -8% 0px"});
+  document.querySelectorAll(".rev").forEach(function(el){io.observe(el)});
+}
+</script>
+</body>
+</html>
